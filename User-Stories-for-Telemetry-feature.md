@@ -1,0 +1,1 @@
+This is a placeholder for User Stories for Telemetry feature
